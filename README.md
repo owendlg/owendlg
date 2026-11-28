@@ -14,7 +14,7 @@
 
 <br/>
 
-## 👾 `whoami`
+## `whoami`
 
 ```bash
 $ whoami
@@ -32,7 +32,7 @@ $ status
 
 <br/>
 
-## ⚡ Stack & Herramientas
+## Stack & Herramientas
 
 <div align="center">
 
@@ -43,7 +43,7 @@ $ status
 
 <br/>
 
-## 📊 Estadísticas
+## Estadísticas
 
 <div align="center">
 
